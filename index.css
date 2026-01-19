@@ -35,15 +35,14 @@ body {
   padding: 18px 0;
 }
 
-.logo {
+/* .logo {
   color: #ffffff;
   font-size: 1.6rem;
   font-weight: 600;
-}
+} */
  .logo img {
-  height: 10vh;
-  width: 100px;
-  border-radius: 20px;
+  height: 7vh;
+  width: 70px;
  }
 
 
